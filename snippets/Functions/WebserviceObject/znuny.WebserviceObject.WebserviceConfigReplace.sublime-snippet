@@ -2,6 +2,8 @@
     <content><![CDATA[
 ${1:my \$Data   = '<OTRS_CONFIG_Home>';
 my \$Result = \$WebserviceObject->WebserviceConfigReplace(\$Data);}
+${2:my \$Data   = '<ZNUNY_CONFIG_Home>';
+my \$Result = \$WebserviceObject->WebserviceConfigReplace(\$Data);}
 
 ]]></content>
     <tabTrigger>znuny.WebserviceObject.WebserviceConfigReplace</tabTrigger>

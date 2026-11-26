@@ -19491,6 +19491,9 @@
                   "7.2",
                   "7.3",
                   "7.5"
+               ],
+               "my $Data   = '<ZNUNY_CONFIG_Home>';\nmy $Result = $WebserviceObject->WebserviceConfigReplace($Data);" : [
+                  "7.5"
                ]
             },
             "WebserviceDelete" : {
