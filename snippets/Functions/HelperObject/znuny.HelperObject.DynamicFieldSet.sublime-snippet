@@ -11,6 +11,17 @@ ${2:my \$Success = \$HelperObject->DynamicFieldSet(
     ObjectID   => \$ObjectID,
     Value      => '123',
 );}
+${3:my \$Success = \$HelperObject->DynamicFieldSet(
+    Field    => 'DF1',
+    ObjectID => \$ObjectID,
+    Value    => '123',
+    UserID   => \$UserID,     # optional
+);}
+${4:my \$Success = \$HelperObject->DynamicFieldSet(
+    Field    => 'DF1',
+    ObjectID => \$ObjectID,
+    Value    => '123',
+);}
 
 ]]></content>
     <tabTrigger>znuny.HelperObject.DynamicFieldSet</tabTrigger>

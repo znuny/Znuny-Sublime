@@ -6913,6 +6913,12 @@
                   "7.2",
                   "7.3",
                   "7.5"
+               ],
+               "my $Success = $HelperObject->DynamicFieldSet(\n    Field    => 'DF1',\n    ObjectID => $ObjectID,\n    Value    => '123',\n    UserID   => $UserID,     # optional\n);" : [
+                  "7.5"
+               ],
+               "my $Success = $HelperObject->DynamicFieldSet(\n    Field    => 'DF1',\n    ObjectID => $ObjectID,\n    Value    => '123',\n);" : [
+                  "7.5"
                ]
             },
             "FillTestEnvironment" : {
