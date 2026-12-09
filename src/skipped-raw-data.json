@@ -979,6 +979,9 @@
          "7.3",
          "7.5"
       ],
+      "_HasConfigurationXMLFiles" : [
+         "7.5"
+      ],
       "_Hash2GETParamString" : [
          "6.4",
          "6.5",
