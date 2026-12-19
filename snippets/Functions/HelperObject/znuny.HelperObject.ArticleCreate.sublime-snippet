@@ -13,10 +13,21 @@ ${1:my \$ArticleID = \$HelperObject->ArticleCreate(
     NoAgentNotify  => 1,
 );}
 ${2:my \$ArticleID = \$HelperObject->ArticleCreate(
+    TicketID       => \$TicketID,
+    SenderType     => 'agent',
+    Subject        => 'UnitTest subject test',
+    Body           => 'UnitTest body test',
+    ContentType    => 'text/plain; charset=ISO-8859-15',
+    HistoryType    => 'OwnerUpdate',
+    HistoryComment => 'Some free text!',
+    UserID         => \$UserID,
+    NoAgentNotify  => 1,
+);}
+${3:my \$ArticleID = \$HelperObject->ArticleCreate(
     TicketID   => \$TicketID,
     SenderType => 'customer',
 );}
-${3:my \$ArticleID = \$HelperObject->ArticleCreate(
+${4:my \$ArticleID = \$HelperObject->ArticleCreate(
     TicketID => \$TicketID,
 );}
 

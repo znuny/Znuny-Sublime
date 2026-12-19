@@ -3,10 +3,25 @@
 ${1:my \$Success = \$PIDObject->PIDDelete(
     Name  => 'PostMasterPOP3',
 );}
-${2:or to force delete even if the PID is registered by another host
+${2:or to delete only the row of one specific process (other rows with the same name are kept)
+my \$Success = \$PIDObject->PIDDelete(
+    Name => 'PostMasterPOP3',
+    PID  => \$PID,
+    Host => 'otherhost',    # optional, default is this host
+);}
+${3:or to force delete even if the PID is registered by another host
 my \$Success = \$PIDObject->PIDDelete(
     Name  => 'PostMasterPOP3',
     Force => 1,
+);}
+${4:or, for "I'm done, clean up only after myself" callers (PostRun), to only
+delete the row if it's still actually this process's own - so a lock
+that got reclaimed by someone else (a Force override, or a
+different-host TTL orphan-reclaim) while this process was still
+running doesn't get deleted out from under whoever now owns it
+my \$Success = \$PIDObject->PIDDelete(
+    Name       => 'PostMasterPOP3',
+    OwnPIDOnly => 1,
 );}
 
 ]]></content>

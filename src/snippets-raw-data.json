@@ -6713,6 +6713,9 @@
                   "7.3",
                   "7.5"
                ],
+               "my $ArticleID = $HelperObject->ArticleCreate(\n    TicketID       => $TicketID,\n    SenderType     => 'agent',\n    Subject        => 'UnitTest subject test',\n    Body           => 'UnitTest body test',\n    ContentType    => 'text/plain; charset=ISO-8859-15',\n    HistoryType    => 'OwnerUpdate',\n    HistoryComment => 'Some free text!',\n    UserID         => $UserID,\n    NoAgentNotify  => 1,\n);" : [
+                  "7.5"
+               ],
                "my $ArticleID = $HelperObject->ArticleCreate(\n    TicketID   => $TicketID,\n    SenderType => 'customer',\n);" : [
                   "6.4",
                   "6.5",
@@ -10553,6 +10556,9 @@
                   "7.3",
                   "7.5"
                ],
+               "or to delete only the row of one specific process (other rows with the same name are kept)\nmy $Success = $PIDObject->PIDDelete(\n    Name => 'PostMasterPOP3',\n    PID  => $PID,\n    Host => 'otherhost',    # optional, default is this host\n);" : [
+                  "7.5"
+               ],
                "or to force delete even if the PID is registered by another host\nmy $Success = $PIDObject->PIDDelete(\n    Name  => 'PostMasterPOP3',\n    Force => 1,\n);" : [
                   "6.0",
                   "6.4",
@@ -10561,6 +10567,9 @@
                   "7.1",
                   "7.2",
                   "7.3",
+                  "7.5"
+               ],
+               "or, for \"I'm done, clean up only after myself\" callers (PostRun), to only\ndelete the row if it's still actually this process's own - so a lock\nthat got reclaimed by someone else (a Force override, or a\ndifferent-host TTL orphan-reclaim) while this process was still\nrunning doesn't get deleted out from under whoever now owns it\nmy $Success = $PIDObject->PIDDelete(\n    Name       => 'PostMasterPOP3',\n    OwnPIDOnly => 1,\n);" : [
                   "7.5"
                ]
             },

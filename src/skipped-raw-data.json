@@ -1476,6 +1476,9 @@
          "7.3",
          "7.5"
       ],
+      "_ProcessIsAlive" : [
+         "7.5"
+      ],
       "_ProcessWidgetDynamicFieldGroupsAdd" : [
          "6.4",
          "6.5",
